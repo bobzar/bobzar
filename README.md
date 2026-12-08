@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Bob 👋
+# Hey, I'm Eran 👋
 
 ### Software Engineering Student | Networks • Cybersecurity • Systems
 
