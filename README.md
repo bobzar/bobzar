@@ -1,49 +1,108 @@
+<div align="center">
+
 # Hey, I'm Bob 👋
 
-### Software Engineering Student | Interested in Systems, Networks & Cybersecurity
+### Software Engineering Student | Networks • Cybersecurity • Systems
 
-I'm a software engineering student at **ORT Singalovski**, interested in understanding how software works under the hood — from low-level systems and network protocols to secure, reliable applications.
+*Building things, understanding how they work, and learning something new with every project.*
 
-- 🔭 **Currently working on:** SENTINEL — a Network Intrusion Detection System (NIDS), currently in development.
-- 🌐 **Interests:** Computer networks, protocol analysis, cybersecurity, systems programming, and machine learning.
-- 🛠️ **Languages:** C, C++, Java, C#, and Python.
-- 📚 **Also learning and working with:** SQL, data structures, algorithms, and software architecture.
-- 🎯 **Goal:** Keep building practical projects, deepen my engineering skills, and learn by solving real technical problems.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Interested+in+Computer+Networks;Exploring+Cybersecurity+%26+Systems;Always+learning%2C+always+building" alt="Typing SVG" />
 
----
+[![GitHub followers](https://img.shields.io/github/followers/bobzar?style=for-the-badge&logo=github&label=Followers)](https://github.com/bobzar)
+[![Profile Views](https://komarev.com/ghpvc/?username=bobzar&style=for-the-badge&color=blue)](https://github.com/bobzar)
 
-## Featured Project
-
-### SENTINEL — Network Intrusion Detection System
-<sub>In development</sub>
-
-A project exploring network traffic analysis and suspicious-activity detection. The planned hybrid architecture combines:
-
-- **C++** for packet processing, protocol parsing, TCP stream handling, and feature extraction.
-- **Python** for detection logic, analysis, and the desktop interface.
-- **SQLite** for storing captured traffic insights and detection results.
-
-The goal is to compare rule-based, statistical, and machine-learning detection approaches, then combine their findings into explainable alerts.
+</div>
 
 ---
 
-## Technical Interests
+## 👨‍💻 About Me
 
-- **Networking:** TCP/IP, DNS, HTTP, TLS metadata, packet analysis, and network protocols.
-- **Security:** Network monitoring, intrusion detection, and defensive security.
-- **Software Engineering:** Data structures, algorithms, object-oriented programming, and system design.
-- **Machine Learning:** Classification, ensemble methods, and anomaly detection.
-
-## Technologies
-
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+- 🎓 Software Engineering student at **ORT Singalovski**
+- 🌐 Interested in **computer networks, protocol analysis, and cybersecurity**
+- ⚙️ Enjoy working close to the system level and understanding what happens under the hood
+- 🧠 Exploring **data structures, algorithms, and machine learning**
+- 🔭 Currently developing **SENTINEL**, a Network Intrusion Detection System
+- 🎯 Focused on building practical projects and becoming a stronger engineer
 
 ---
 
-*Learning continuously. Building thoughtfully. Improving with every project.*
+## 🚀 Featured Project
+
+### 🛡️ SENTINEL — Network Intrusion Detection System
+**Status: In Development**
+
+A network security project focused on analyzing traffic and identifying suspicious activity.
+
+**Planned architecture:**
+
+| Component | Technology | Responsibility |
+|:--|:--|:--|
+| Traffic engine | C++ | Packet processing, protocol parsing, TCP stream handling |
+| Detection & analysis | Python | Rule-based, statistical, and ML-based detection |
+| Data storage | SQLite | Captures, extracted features, and detection results |
+
+The goal is to combine multiple detection approaches and produce explainable alerts from network traffic.
+
+---
+
+## 🧰 Tech Stack & Tools
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,cs,python" alt="C, C++, Java, C sharp, Python" />
+</p>
+
+### Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,sqlite" alt="Git, GitHub, VS Code, Linux, SQLite" />
+</p>
+
+### Areas I'm Exploring
+<p>
+  <img src="https://img.shields.io/badge/Computer_Networks-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cybersecurity-222222?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine_Learning-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Systems_Programming-444444?style=for-the-badge" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bobzar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bobzar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=bobzar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=bobzar&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies" />
+</div>
+
+---
+
+## 🎸 Beyond the Code
+
+- 💪 **Fitness:** Strength training and constantly pushing my limits
+- 🎵 **Music:** Rock and metal, discovering new music and playing guitar
+
+---
+
+## 💬 My Approach
+
+> Understand the problem. Learn the fundamentals. Build the solution. Keep improving.
+
+<div align="center">
+
+### Thanks for stopping by! ⭐
+
+*One commit at a time.*
+
+</div>
